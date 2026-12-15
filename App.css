@@ -1,0 +1,31 @@
+:root {
+    --texto-grande: 1.2rem;
+
+    /* Colores */
+    --color-primario: rgb#656565;
+    --color-secundario:rgb#9F9F9F;
+    --color-fondo:  rgb#EED7DA;
+
+      /* Tamaños de texto */
+    --texto-pequeño: 0.8rem;
+    --texto-mediano: 1rem;
+    --texto-grande: 1.2rem;
+
+    /* Colores */
+    --color-primario: #f69ABD;
+    --color-secundario: #FE5D9F;
+    --color-fondo: #f70ea9;
+}
+
+/* Estilos globales */
+body {
+    background-color: var(--color-fondo);
+    margin: .10rem;
+    padding: .10rem;
+}
+
+h1 {
+    font-size: 5rem;
+    color: var(--color-primario);
+    letter-spacing: 0.3rem;
+}

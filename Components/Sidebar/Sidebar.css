@@ -1,0 +1,40 @@
+.sidebar {
+  width: 235px;
+  background: linear-gradient(#e6dcf5, #ddd0f0);
+  padding: 12px;
+  transition: margin-left 0.3s;
+  flex-shrink: 0;
+  color: #222;
+}
+
+.sidebar.closed {
+  margin-left: -235px;
+}
+
+.sidebar-head {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.side-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #222;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.side-link.active {
+  background: #fff;
+}
+
+.sidebar-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
